@@ -13,10 +13,16 @@ Settings are stored in `config/mobsettings-common.toml`.
 | <code>experienceModifiers</code> |<code>entity&#124;[dimension]&#124;multiplier</code>                      |Multiply the experience a mob drops               |
 | <code>despawnRanges</code> |<code>entity&#124;range&#124;[dimension]</code>                               |Set despawn distance from players                 |
 | <code>lightSpawnRestrictions</code> |<code>entity&#124;[minLight]&#124;[maxLight]&#124;[dimension]&#124;[biome]</code>  |Limit natural spawns by light level               |
+| <code>maxGroupPlacement</code> |<code>1</code> to <code>128</code> (default <code>64</code>)                     |Largest group `addSpawns` or `spawnGroupSizes` can place |
+| <code>experimentalInspectScreen</code> |<code>true</code> / <code>false</code> (default <code>false</code>)  |Make `/mobsettings inspect` open a screen instead of printing to chat |
 
 Fields in `[brackets]` are optional: leave them off the end of a line, or write `?` to skip one and set a later field. `entity` can be an entity ID, an entity tag (`#namespace:tag`), `modid:*` or `*`. `biome` can be a biome ID, a biome tag (`#namespace:tag`) or `*`.
 
 See [[Writing Rules]] for the general syntax rules, and [[Custom Mob Drops]], [[Custom Mob Spawning]] and [[Mob Stats and Behavior]] for detailed examples of each setting.
+
+## Group Size Limit
+
+Groups from `addSpawns` and `spawnGroupSizes` are placed by Mob Settings rather than vanilla (which stops at around 4). A whole group is placed at once and the mob cap is only checked beforehand, so a very large group can push past the cap and cause a short lag spike. `maxGroupPlacement` caps this. Older configs set above 128 are reset to 64.
 
 ## Applying Changes
 
@@ -26,7 +32,7 @@ See [[Writing Rules]] for the general syntax rules, and [[Custom Mob Drops]], [[
 
 ## Multiplayer
 
-The server's config decides how mobs behave. Edit the config file on the server; the in-game screen edits your local copy.
+The server's config decides how mobs behave. Edit the config file on the server; the in-game screen edits your local copy. Players who aren't operators get a notice instead of the config screen, since their local config has no effect there.
 
 ## Config Upgrades
 
