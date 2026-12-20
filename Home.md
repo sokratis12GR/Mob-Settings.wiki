@@ -1,20 +1,20 @@
 # Mob Settings
 
-**Customize mob drops, spawning, stats, damage, experience and despawning in Minecraft — for both vanilla and modded mobs!**
+**Customize mob drops, spawning, stats, damage, experience and despawning in Minecraft - for both vanilla and modded mobs!**
 
 Mob Settings is a lightweight, highly configurable mod that gives you control over how mobs behave in your world, through an in-game config screen or a simple config file.
 
 ## Pages
 
-*   [[Writing Rules]] — the basic syntax every rule shares.
-*   [[In-Game Config Screen]] — what the Mods menu config screen can do.
-*   [[Custom Mob Drops]] — `removeDrops`, `extraDrops`.
-*   [[Custom Mob Spawning]] — `removeSpawns`, `addSpawns`, `spawnGroupSizes`, `lightSpawnRestrictions`.
-*   [[Mob Stats and Behavior]] — `attributeOverrides`, `damageModifiers`, `experienceModifiers`, `despawnRanges`.
-*   [[Commands]] — `/mobsettings spawns`, `drops` and `inspect` for checking what your rules actually do.
-*   [[Modded Mob Support]] — using mobs/items/dimensions/biomes from other mods.
-*   [[Configuration Reference]] — the full settings table, applying changes, multiplayer, config upgrades.
-*   [[Legacy Version 1.12]] — how the original 1.12 version worked.
+*   [[Writing Rules]] - the basic syntax every rule shares.
+*   [[In-Game Config Screen]] - what the Mods menu config screen can do.
+*   [[Custom Mob Drops]] - `removeDrops`, `extraDrops`.
+*   [[Custom Mob Spawning]] - `removeSpawns`, `addSpawns`, `spawnGroupSizes`, `lightSpawnRestrictions`.
+*   [[Mob Stats and Behavior]] - `attributeOverrides`, `damageModifiers`, `experienceModifiers`, `despawnRanges`.
+*   [[Commands]] - `/mobsettings spawns`, `drops` and `inspect` for checking what your rules actually do.
+*   [[Modded Mob Support]] - using mobs/items/dimensions/biomes from other mods.
+*   [[Configuration Reference]] - the full settings table, applying changes, multiplayer, config upgrades.
+*   [[Legacy Version 1.12]] - how the original 1.12 version worked.
 
 ## Features
 

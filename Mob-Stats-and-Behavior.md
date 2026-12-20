@@ -57,6 +57,8 @@ experienceModifiers = [
 
 The dimension is where the mob dies, and only one line applies to each death. A line for a specific mob wins over a `*` line, then a line for one dimension wins over a line for every dimension. Fractions become a chance of one more point, so 1 experience at 1.5x gives 1 or 2.
 
+Experience modifiers are applied last, after any other mods that change experience, so they also multiply experience added by those mods.
+
 ### Despawn Ranges
 
 Set how far a mob can be from the nearest player before it despawns, in every dimension or just one.

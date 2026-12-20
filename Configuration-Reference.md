@@ -37,3 +37,5 @@ The server's config decides how mobs behave. Edit the config file on the server;
 ## Config Upgrades
 
 Older config files are upgraded automatically the first time they load. Spawn and attribute lines without a dimension are rewritten with a `*` dimension and mean the same as before. The `configVersion` setting tracks this, so please don't edit it.
+
+Configs from older Minecraft versions also go through this once: vanilla entity and item IDs, item data in `addSpawns` equipment, and attribute IDs (for example `generic.max_health` becomes `max_health`) are renamed to their current names. Modded IDs, wildcards and tags are left as written, and a line that can't be upgraded is kept unchanged. The hidden `dataVersion` setting tracks which version the file was upgraded for.

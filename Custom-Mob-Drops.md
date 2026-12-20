@@ -25,7 +25,7 @@ Add extra drops to any living mob.
 *   Choose the item, the amount (default 1), and a drop chance from `0.0` (never) to `1.0` (always, the default).
 *   Add `T` as the looting field to let Looting add 0 to 1 extra items per level.
 *   Optionally restrict to one dimension.
-*   Optionally give the item data — enchantments, a custom name, damage or unbreakable — using the in-game item data editor (see [[In-Game Config Screen]]) or `/give`-style component text.
+*   Optionally give the item data - enchantments, a custom name, damage or unbreakable - using the in-game item data editor (see [[In-Game Config Screen]]) or `/give`-style component text.
 *   Optionally require a player kill for extra drops with `dropOnlyOnPlayerKill`.
 
 ```
